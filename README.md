@@ -9,8 +9,7 @@ It includes sections such as About Me, Skills, Projects, Contact Form, and more.
 ## 🔗 Live Demo
 
 Check out the live deployed portfolio here:  
-https://karthikportfoliojavascript.netlify.app/ :contentReference[oaicite:1]{index=1}
-
+https://karthikportfoliojavascript.netlify.app/ 
 ---
 
 ##  Project Overview
